@@ -1,0 +1,48 @@
+{
+  "campusInfo": {
+    "name": "Indira College of Engineering & Management",
+    "location": "Parandwadi, Pune",
+    "image": "https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=1000&q=80"
+  },
+  "announcements": [
+    { "id": "ANN-1", "title": "Annual TechFest 'Anovus 2026' Registration Open", "date": "Dec 15, 2026", "badge": "Event" },
+    { "id": "ANN-2", "title": "Mid-Semester Examination Schedule Published", "date": "Dec 18, 2026", "badge": "Academic" }
+  ],
+  "events": [
+    { "id": "EV-1", "title": "AI & Generative Coding Workshop", "date": "DEC 12", "time": "10:00 AM", "location": "Auditorium Hall B" },
+    { "id": "EV-2", "title": "Inter-College Cricket Tournament Finals", "date": "DEC 14", "time": "03:00 PM", "location": "Main Sports Ground" }
+  ],
+  "facilities": [
+    { "id": "FAC-1", "name": "Central Library", "openTime": "08:00", "closeTime": "22:00", "status": "Open", "zone": "Academic Block" },
+    { "id": "FAC-2", "name": "AI & Robotics Lab", "openTime": "09:00", "closeTime": "18:00", "status": "Open", "zone": "IT Building" },
+    { "id": "FAC-3", "name": "Sports Ground & Turf", "openTime": "06:00", "closeTime": "21:00", "status": "Open", "zone": "Outdoor Arena" },
+    { "id": "FAC-4", "name": "Central Canteen", "openTime": "07:30", "closeTime": "20:00", "status": "Open", "zone": "Student Plaza" }
+  ],
+  "mapPins": [
+    { "id": "PIN-1", "name": "Main Administrative Building", "coords": { "x": 50, "y": 30 }, "desc": "Director office, admissions, accounts desk." },
+    { "id": "PIN-2", "name": "Hostel Block A & B", "coords": { "x": 25, "y": 60 }, "desc": "Student residential quarters & warden rooms." },
+    { "id": "PIN-3", "name": "Central Library", "coords": { "x": 75, "y": 45 }, "desc": "Reference books, digital terminals & reading hall." },
+    { "id": "PIN-4", "name": "Gym & Sports Complex", "coords": { "x": 30, "y": 80 }, "desc": "Indoor games, gymnasium, and equipment rental." }
+  ],
+  "timetable": [
+    { "time": "09:00 AM - 10:00 AM", "subject": "Data Structures & Algorithms", "room": "Lab 302", "faculty": "Dr. A. Sharma" },
+    { "time": "10:00 AM - 11:00 AM", "subject": "Object Oriented Programming", "room": "Hall 104", "faculty": "Prof. S. Patil" },
+    { "time": "11:15 AM - 12:15 PM", "subject": "Engineering Mathematics III", "room": "Hall 104", "faculty": "Dr. V. Kulkarni" },
+    { "time": "01:15 PM - 03:15 PM", "subject": "Web Tech & UI Lab", "room": "Lab 201", "faculty": "Prof. M. Deshmukh" }
+  ],
+  "busTimings": [
+    { "route": "Route 1: Pune Station via Wakad", "departure": "07:15 AM & 04:30 PM", "busNo": "MH-12-PA-4021" },
+    { "route": "Route 2: Chinchwad Station via Pimple Saudagar", "departure": "07:30 AM & 04:30 PM", "busNo": "MH-12-PA-8822" },
+    { "route": "Route 3: Hinjewadi Phase 1 & 3", "departure": "07:45 AM & 04:30 PM", "busNo": "MH-12-PA-1109" }
+  ],
+  "emergencyContacts": [
+    { "name": "Hostel Warden (Dr. V. K. Deshmukh)", "phone": "+91 98230 11223", "role": "Hostel Emergency" },
+    { "name": "Campus Security Gate 1", "phone": "+91 98230 44556", "role": "Gate & Access" },
+    { "name": "Medical Emergency Desk", "phone": "+91 98230 99911", "role": "First Aid & Ambulance" }
+  ],
+  "adminAuditLogs": [
+    { "id": "LOG-101", "action": "Gate Pass Issued", "user": "Warden Deshmukh", "time": "10:30 AM", "category": "Hostel" },
+    { "id": "LOG-102", "action": "Facility Status Updated", "user": "Admin System", "time": "09:00 AM", "category": "Campus" },
+    { "id": "LOG-103", "action": "Emergency Contact Dialed", "user": "Student #402", "time": "08:15 AM", "category": "Safety" }
+  ]
+}

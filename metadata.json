@@ -1,0 +1,6 @@
+{
+  "name": "NestMate",
+  "description": "Everything a hostel needs. One nest. Hostel, gym, mess, and campus management platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

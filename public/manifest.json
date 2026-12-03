@@ -1,0 +1,21 @@
+{
+  "name": "NestMate - Campus OS",
+  "short_name": "NestMate",
+  "description": "Everything a hostel needs. One nest. Hostel, gym, mess, and campus management platform.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0B1020",
+  "theme_color": "#FF5A4E",
+  "icons": [
+    {
+      "src": "/src/assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/src/assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

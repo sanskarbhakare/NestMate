@@ -1,0 +1,94 @@
+{
+  "hostelInfo": {
+    "blockName": "Block A - Shivalik Residency",
+    "roomNumber": "Room 304",
+    "roommates": [
+      {"name": "Rohan Patil", "branch": "Computer Engg"},
+      {"name": "Aditya Kulkarni", "branch": "AI & Data Science"}
+    ],
+    "warden": "Dr. V. K. Deshmukh",
+    "image": "https://images.unsplash.com/photo-1555854877-bab0e564b8d5?auto=format&fit=crop&w=1000&q=80"
+  },
+  "outpasses": [
+    {
+      "id": "PASS-9021",
+      "destination": "Pune Station / Weekend Visit",
+      "outTime": "2026-12-05T17:00",
+      "inTime": "2026-12-07T20:00",
+      "reason": "Family function and weekend rest",
+      "status": "approved",
+      "qrCodeData": "PASS-9021-INDIRA-HOSTEL-SECURE",
+      "timeline": [
+        {"title": "Applied", "time": "Dec 3, 08:30 AM", "status": "completed"},
+        {"title": "Warden Approved", "time": "Dec 3, 09:15 AM", "status": "completed"},
+        {"title": "Pass Issued & QR Ready", "time": "Dec 3, 09:16 AM", "status": "current"},
+        {"title": "Returned", "time": "Pending", "status": "upcoming"}
+      ]
+    },
+    {
+      "id": "PASS-8843",
+      "destination": "Hinjewadi IT Park (Project Work)",
+      "outTime": "2026-11-28T14:00",
+      "inTime": "2026-11-28T19:00",
+      "reason": "Hackathon hardware procurement",
+      "status": "returned",
+      "qrCodeData": "PASS-8843-INDIRA-HOSTEL-SECURE",
+      "timeline": [
+        {"title": "Applied", "time": "Nov 28, 10:00 AM", "status": "completed"},
+        {"title": "Warden Approved", "time": "Nov 28, 10:30 AM", "status": "completed"},
+        {"title": "Pass Issued", "time": "Nov 28, 10:31 AM", "status": "completed"},
+        {"title": "Returned", "time": "Nov 28, 06:45 PM", "status": "completed"}
+      ]
+    }
+  ],
+  "maintenanceTickets": [
+    {
+      "id": "TKT-3041",
+      "category": "electrical",
+      "description": "Ceiling fan regulator sparking on speed 3.",
+      "status": "active",
+      "assignedTo": "Electrician Ramesh",
+      "createdAt": "2026-12-03T09:00:00",
+      "slaDeadline": "2026-12-03T12:00:00",
+      "proofPhoto": null,
+      "timeline": [
+        {"title": "Ticket Logged", "time": "09:00 AM", "status": "completed"},
+        {"title": "Auto-Routed to Electrician", "time": "09:01 AM", "status": "completed"},
+        {"title": "In Progress (SLA Active)", "time": "Live", "status": "current"},
+        {"title": "Resolved", "time": "Pending", "status": "upcoming"}
+      ]
+    },
+    {
+      "id": "TKT-2980",
+      "category": "wifi",
+      "description": "Ethernet port speed drop in Room 304.",
+      "status": "resolved",
+      "assignedTo": "IT Support Team",
+      "createdAt": "2026-12-01T14:20:00",
+      "slaDeadline": "2026-12-01T16:20:00",
+      "proofPhoto": "https://images.unsplash.com/photo-1544717305-2782549b5136?auto=format&fit=crop&w=600&q=80",
+      "timeline": [
+        {"title": "Ticket Logged", "time": "Dec 1, 02:20 PM", "status": "completed"},
+        {"title": "Assigned to IT", "time": "Dec 1, 02:25 PM", "status": "completed"},
+        {"title": "Switch Port Reset", "time": "Dec 1, 03:10 PM", "status": "completed"},
+        {"title": "Resolved & Confirmed", "time": "Dec 1, 03:15 PM", "status": "completed"}
+      ]
+    }
+  ],
+  "notices": [
+    {
+      "id": "NOTICE-1",
+      "title": "Mandatory Hostel General Body Meeting",
+      "date": "Dec 10, 2026",
+      "content": "All Block A & B residents must attend the annual winter semester briefing in the central auditorium at 6:00 PM.",
+      "pinned": true
+    },
+    {
+      "id": "NOTICE-2",
+      "title": "Wi-Fi Maintenance & Upgradation",
+      "date": "Dec 6, 2026",
+      "content": "High-speed core switch upgrades scheduled between 2:00 AM and 5:00 AM. Brief connectivity interruption expected.",
+      "pinned": true
+    }
+  ]
+}
